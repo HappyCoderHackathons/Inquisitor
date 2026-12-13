@@ -9,7 +9,7 @@ dependencies = [
     "jsonschema[format]>=4.26.0,<5",
     "numpy>=2,<3",
     "pymongo>=4.19.0,<5",
-    "scikit-learn>=1.6,<2",
+    "scikit-learn>=1.10.0,<2",
 ]
 
 [dependency-groups]
